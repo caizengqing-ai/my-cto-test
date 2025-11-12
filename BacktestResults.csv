@@ -1,0 +1,10 @@
+Parameter_Set,Period,Total_Trades,Winning_Trades,Losing_Trades,Win_Rate,Total_Profit,Max_Drawdown,Sharpe_Ratio,Profit_Factor,Comments
+Aggressive_Profile_1,2023-Q1,245,152,93,62.04%,"$48,250","12.3%",1.45,2.18,"Optimal settings for Jan-Mar"
+Aggressive_Profile_2,2023-Q2,198,124,74,62.63%,"$35,680","14.2%",1.28,1.95,"Moderate summer performance"
+Aggressive_Profile_3,2023-Q3,267,163,104,61.05%,"$52,100","13.8%",1.52,2.31,"Strong Q3 results"
+Aggressive_Profile_4,2023-Q4,213,138,75,64.79%,"$41,520","11.7%",1.68,2.42,"Best performance in Q4"
+Balanced_Profile_1,2023-Full,923,565,358,61.23%,"$177,550","13.2%",1.48,2.21,"Full year balanced approach"
+Conservative_Profile_1,2023-Full,856,523,333,61.10%,"$125,340","9.8%",1.65,2.15,"Full year conservative approach"
+High_Aggression_1,2023-Q4,156,92,64,58.97%,"$28,450","16.5%",1.15,1.78,"High risk/high reward"
+Low_Aggression_1,2023-Q4,291,186,105,63.92%,"$35,670","8.2%",1.82,2.18,"Lower volatility approach"
+Optimized_v2,2024-Jan,187,119,68,63.64%,"$39,200","11.5%",1.71,2.35,"Current version performance"
